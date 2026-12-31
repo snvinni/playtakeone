@@ -1,0 +1,37 @@
+/* Take One em desenvolvimento: uma tela só. --u é a unidade do desenho (a tela do app tem 390). */
+*,*::before,*::after{box-sizing:border-box}
+:root{--u:calc(100vw / 390);--tinta:#0e0d12;--sol:#ffd23f;--m:24px}
+html{-webkit-text-size-adjust:100%;background:var(--tinta)}
+body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:var(--sol);color:var(--tinta);font:600 18px/1.4 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,p{margin:0}
+h1,.marca{font-weight:800;font-stretch:122%;letter-spacing:-.03em;line-height:1;text-wrap:balance}
+a{color:inherit;text-underline-offset:4px}img,svg{display:block}
+:focus-visible{outline:3px solid;outline-offset:3px}
+.w{width:100%;max-width:1200px;margin:0 auto;padding:0 var(--m)}
+.topo{display:flex;justify-content:space-between;align-items:center;padding-top:16px}
+.marca{display:inline-flex;align-items:center;font-size:26px}
+.marca svg{width:.83em;height:.83em;margin:.17em .04em 0}
+.idioma{display:inline-flex;align-items:center;min-height:48px;font-size:16px}
+main{flex:1;display:flex;flex-direction:column}
+.fala{padding-top:26px;padding-bottom:10px}
+h1{font-size:clamp(40px,14.4vw,62px)}
+.fala p{margin-top:16px;font-size:20px}
+.cena{position:relative;width:calc(390*var(--u));margin:auto auto -1px}
+.cena svg{position:relative;width:100%;overflow:visible}
+.cena img{position:absolute;left:28%;top:6.35%;width:46.8%;height:auto}
+footer{position:relative;background:var(--tinta);color:#fff;font-size:16px;padding:6px 0 26px}
+footer nav{display:flex;flex-wrap:wrap;gap:0 24px}
+footer nav a{display:inline-flex;align-items:center;min-height:48px;text-decoration:none}
+footer nav a:hover{text-decoration:underline}
+footer p{color:#c9c5d1;margin-top:4px}footer p a{color:#fff}
+@media (min-width:560px){:root{--u:1.44px}h1{font-size:68px}}
+@media (min-width:900px){
+  :root{--u:min(1.6px,.2vh);--m:40px}
+  .topo{padding-top:26px}.marca{font-size:32px}
+  main{position:relative}
+  .fala{padding-top:clamp(20px,5vh,60px)}
+  h1{font-size:clamp(76px,8.6vw,116px);max-width:9em}
+  .fala p{font-size:26px;margin-top:22px}
+  .cena{margin:auto max(40px,calc(50vw - 560px)) -1px auto}
+  footer .w{display:flex;justify-content:space-between;align-items:center}footer p{margin:0}
+}
