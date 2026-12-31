@@ -16,6 +16,11 @@ main{flex:1;display:flex;flex-direction:column}
 .fala{padding-top:26px;padding-bottom:10px}
 h1{font-size:clamp(40px,14.4vw,62px)}
 .fala p{margin-top:16px;font-size:20px}
+.lojas{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.bt{display:inline-flex;flex-direction:column;justify-content:center;min-height:60px;padding:0 26px;border-radius:32px;background:var(--tinta);color:#fff;font-weight:700;font-size:19px;line-height:1.15;text-decoration:none}
+.bt small{font-size:14px;font-weight:600;color:#c9c5d1}
+.bt:hover{background:#2a2732}.bt:active{background:#3a3644}
+.ios .play,.android .ios{display:none}
 .cena{position:relative;width:calc(390*var(--u));margin:auto auto -1px}
 .cena svg{position:relative;width:100%;overflow:visible}
 .cena img{position:absolute;left:28%;top:6.35%;width:46.8%;height:auto}
