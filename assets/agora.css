@@ -13,7 +13,7 @@ a{color:inherit;text-underline-offset:4px}img,svg{display:block}
 .marca svg{width:.83em;height:.83em;margin:.17em .04em 0}
 .idioma{display:inline-flex;align-items:center;min-height:48px;font-size:16px}
 main{flex:1;display:flex;flex-direction:column}
-.fala{padding-top:26px;padding-bottom:10px}
+.fala{padding-top:26px;padding-bottom:calc(27*var(--u) + 22px)} /* as orelhas passam 27 acima da cena */
 h1{font-size:clamp(40px,14.4vw,62px)}
 .fala p{margin-top:16px;font-size:20px}
 .lojas{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
@@ -23,7 +23,8 @@ h1{font-size:clamp(40px,14.4vw,62px)}
 .ios .play,.android .ios{display:none}
 .cena{position:relative;width:calc(390*var(--u));margin:auto auto -1px}
 .cena svg{position:relative;width:100%;overflow:visible}
-.cena img{position:absolute;left:28%;top:6.35%;width:46.8%;height:auto}
+/* a gata inteira, em cima da poltrona: nada do assento passa na frente dela */
+.cena img{position:absolute;z-index:1;left:26.1%;top:-10.2%;width:44%;height:auto}
 footer{position:relative;background:var(--tinta);color:#fff;font-size:16px;padding:6px 0 26px}
 footer nav{display:flex;flex-wrap:wrap;gap:0 24px}
 footer nav a{display:inline-flex;align-items:center;min-height:48px;text-decoration:none}
@@ -40,3 +41,5 @@ footer p{color:#c9c5d1;margin-top:4px}footer p a{color:#fff}
   .cena{margin:auto max(40px,calc(50vw - 560px)) -1px auto}
   footer .w{display:flex;justify-content:space-between;align-items:center}footer p{margin:0}
 }
+/* há lugar ao lado dos botões: a cena sobe e a gata cabe inteira em tela baixa */
+@media (min-width:1100px){.fala{padding-bottom:0;margin-bottom:-90px}}
